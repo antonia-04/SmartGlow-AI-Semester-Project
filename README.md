@@ -1,6 +1,4 @@
-# ai-projects-smartglow
-
-### Monitorizare probleme cosmetice ale tenului (riduri, puncte negre, acnee, etc.)
+## Monitorizare probleme cosmetice ale tenului (riduri, puncte negre, acnee, etc.)
 
 Echipă:
 
