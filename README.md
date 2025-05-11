@@ -3,6 +3,7 @@
 ### Monitorizare probleme cosmetice ale tenului (riduri, puncte negre, acnee, etc.)
 
 Echipă:
+
 Mera Maria-Mădălina
 
 Moga Antonia-Teodora
