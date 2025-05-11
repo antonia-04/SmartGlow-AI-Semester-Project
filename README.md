@@ -12,6 +12,8 @@ Muntean Larisa
 
 DOCS: [link](https://docs.google.com/document/d/18mDviQmpkgwl8IZX0pVNrYCMJiS0_PtLkZ4bX_4DqbM/edit?usp=sharing)
 
+Dataset: [Dataset](https://drive.google.com/drive/folders/178J4cy6DblcgNz1ka8KQjRMcnDzC-dt0?usp=sharing)
+
 #### Scop
 
 Dezvoltarea unui sistem inteligent care sa permita identificarea problemelor cosmetice ale tenului (riduri, puncte negre, acnee, etc.) si sa ofere recomandari pentru ingrijirea pielii.
