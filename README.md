@@ -10,6 +10,8 @@ Moisă Clementina
 
 Muntean Larisa
 
+DOCS: [link](https://docs.google.com/document/d/18mDviQmpkgwl8IZX0pVNrYCMJiS0_PtLkZ4bX_4DqbM/edit?usp=sharing)
+
 #### Scop
 
 Dezvoltarea unui sistem inteligent care sa permita identificarea problemelor cosmetice ale tenului (riduri, puncte negre, acnee, etc.) si sa ofere recomandari pentru ingrijirea pielii.
