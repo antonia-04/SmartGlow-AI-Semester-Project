@@ -4,8 +4,11 @@
 
 Echipă:
 Mera Maria-Mădălina
+
 Moga Antonia-Teodora
+
 Moisă Clementina
+
 Muntean Larisa
 
 #### Scop
