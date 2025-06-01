@@ -4,3 +4,8 @@
 !.gitignore
 !README.md
 !test.py
+!Dark-spots-CNN.py
+!Dark-spots-test.py
+!resnet_skin_model.h5
+!resnet_skin_model1.h5
+!resnet_skin_model2.h5

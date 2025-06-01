@@ -1,0 +1,49 @@
+Model simplu:
+Overall Accuracy: 0.55
+Confusion Matrix:
+ [[37 10]
+ [26  7]]
+Classification Report:
+               precision    recall  f1-score   support
+
+  clear_skin       0.59      0.79      0.67        47
+  dark_spots       0.41      0.21      0.28        33
+
+    accuracy                           0.55        80
+   macro avg       0.50      0.50      0.48        80
+weighted avg       0.51      0.55      0.51        80
+
+
+
+Model 1:
+FINAL RESULTS
+Overall Accuracy: 0.575
+Confusion Matrix:
+ [[43  4]
+ [30  3]]
+Classification Report:
+               precision    recall  f1-score   support
+
+  clear_skin       0.59      0.91      0.72        47
+  dark_spots       0.43      0.09      0.15        33
+
+    accuracy                           0.57        80
+   macro avg       0.51      0.50      0.43        80
+weighted avg       0.52      0.57      0.48        80
+
+
+Model 2:
+FINAL RESULTS
+Overall Accuracy: 0.5375
+Confusion Matrix:
+ [[26 21]
+ [16 17]]
+Classification Report:
+               precision    recall  f1-score   support
+
+  clear_skin       0.62      0.55      0.58        47
+  dark_spots       0.45      0.52      0.48        33
+
+    accuracy                           0.54        80
+   macro avg       0.53      0.53      0.53        80
+weighted avg       0.55      0.54      0.54        80
