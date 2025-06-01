@@ -15,7 +15,10 @@ DOCS: [link](https://docs.google.com/document/d/18mDviQmpkgwl8IZX0pVNrYCMJiS0_Pt
 Dataset: [Dataset](https://drive.google.com/drive/folders/178J4cy6DblcgNz1ka8KQjRMcnDzC-dt0?usp=sharing)
 
 ### INFO pentru a rula ce am facut:
-`cd "Python Project" 
+
+descarca fisierele din acnee si clear_skin si modifica path urile!
+
+cd "Python Project" 
 
 python -m venv smartglow-env
 & ".\smartglow-env\Scripts\Activate.ps1"
@@ -36,7 +39,7 @@ pip install fastapi[all]
 python api.py
 
 uvicorn main:app --reload
-`
+
 
 ## Rezultate obținute:
 
