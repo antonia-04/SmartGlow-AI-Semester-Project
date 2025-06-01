@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Skin Analyzer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    input, button {
+      margin-top: 10px;
+    }
+    #result {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Skin Analyzer - Acne Detection</h1>
+
+  <input type="file" id="imageInput" accept="image/*" /><br />
+  <button onclick="uploadImage()">Upload & Analyze</button>
+
+  <div id="result"></div>
+
+  <script>
+    async function uploadImage() {
+      const input = document.getElementById("imageInput");
+      const file = input.files[0];
+
+      if (!file) {
+        alert("Please select an image file first.");
+        return;
+      }
+
+      const formData = new FormData();
+      formData.append("image", file);
+
+      try {
+        const response = await fetch("http://127.0.0.1:8000/analyze-skin", {
+          method: "POST",
+          body: formData
+        });
+
+        if (!response.ok) {
+          throw new Error("Request failed: " + response.statusText);
+        }
+
+        const data = await response.json();
+
+        if (!data.acne) {
+          document.getElementById("result").innerHTML = "<p style='color:red;'>No acne data in response.</p>";
+          return;
+        }
+
+        let resultHTML = `<h3>Prediction Result:</h3>`;
+
+        resultHTML += `
+          <p><strong>Acne label:</strong> ${data.acne.label}</p>
+          <p><strong>Confidence:</strong> ${(data.acne.confidence * 100).toFixed(2)}%</p>
+        `;
+
+
+        document.getElementById("result").innerHTML = resultHTML;
+
+      } catch (error) {
+        document.getElementById("result").innerHTML = `<p style="color: red;">Error: ${error.message}</p>`;
+      }
+    }
+  </script>
+
+</body>
+</html>
