@@ -14,6 +14,38 @@ DOCS: [link](https://docs.google.com/document/d/18mDviQmpkgwl8IZX0pVNrYCMJiS0_Pt
 
 Dataset: [Dataset](https://drive.google.com/drive/folders/178J4cy6DblcgNz1ka8KQjRMcnDzC-dt0?usp=sharing)
 
+### INFO pentru a rula ce am facut:
+`cd "Python Project" 
+
+python -m venv smartglow-env
+& ".\smartglow-env\Scripts\Activate.ps1"
+pip install fastapi uvicorn tensorflow pillow numpy
+pip install scikit-learn
+
+
+python acne_train.py => se creeaza modelul in acne_model.h5 (local)
+
+python acne_test_antonia.py
+
+pip install python-multipart
+
+pip install pillow
+
+pip install fastapi[all]
+
+python api.py
+
+uvicorn main:app --reload
+`
+
+## Rezultate obținute:
+
+Final validation accuracy: 62.62%
+
+Binary accuracy (acne vs clear_skin):
+Binary acne detection accuracy: 90.65%
+
+
 #### Scop
 
 Dezvoltarea unui sistem inteligent care sa permita identificarea problemelor cosmetice ale tenului (riduri, puncte negre, acnee, etc.) si sa ofere recomandari pentru ingrijirea pielii.
