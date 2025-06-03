@@ -1,3 +1,21 @@
+Model Keras:
+FINAL RESULTS
+Overall Accuracy: 0.5375
+Confusion Matrix:
+ [[30 17]
+ [20 13]]
+Classification Report:
+               precision    recall  f1-score   support
+
+  clear_skin       0.60      0.64      0.62        47
+  dark_spots       0.43      0.39      0.41        33
+
+    accuracy                           0.54        80
+   macro avg       0.52      0.52      0.52        80
+weighted avg       0.53      0.54      0.53        80
+
+
+
 Model simplu:
 Overall Accuracy: 0.55
 Confusion Matrix:

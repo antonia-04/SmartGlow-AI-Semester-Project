@@ -13,7 +13,7 @@ from sklearn.utils.class_weight import compute_class_weight
 IMG_SIZE = (256, 256)
 BATCH_SIZE = 32
 DATASET_PATH = r'C:\Users\Omen\Desktop\Facultate\An 2\Sem II\Inteligenta Artificiala\dataset'
-MODEL_SAVE_PATH = 'resnet_skin_model2.h5'
+MODEL_SAVE_PATH = 'resnet_skin_model.keras'
 
 # ImageDataGenerators
 train_datagen = ImageDataGenerator(

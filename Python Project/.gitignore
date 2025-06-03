@@ -24,6 +24,7 @@ share/
 *.ckpt
 *.pb
 *pyd
+*.keras
 
 # If using TensorFlow with compiled binaries
 tensorflow/
