@@ -35,5 +35,7 @@ tensorflow/
 # Allow only these:
 !.gitignore
 !README.md
-!Dark-spots-CNN.py
-!Dark-spots-test.py
+!Clem's model.png
+!clem-summary
+!dataset-link
+!SMARTGLOW_Complete_Dataset_analysis.ipynb
