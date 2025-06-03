@@ -1,6 +1,18 @@
-# created by virtualenv automatically
-*
+smartglow-env/
+smartglow-env copy/
+
+__pycache__/
+*.pyc
+
+acne_model.h5
+
+* 
 
 !.gitignore
 !README.md
-!test.py
+!*.py
+!static/
+
+# created by virtualenv automatically
+
+
