@@ -32,8 +32,24 @@ tensorflow/
 # Ignore everything by default
 *
 
+smartglow-env/
+smartglow-env copy/
+
+__pycache__/
+*.pyc
+
+acne_model.h5
+
+* 
+
 # Allow only these:
 !.gitignore
 !README.md
 !Dark-spots-CNN.py
 !Dark-spots-test.py
+!*.py
+!static/
+
+# created by virtualenv automatically
+
+
