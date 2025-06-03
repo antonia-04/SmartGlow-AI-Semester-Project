@@ -15,6 +15,7 @@
 
 * [Docs Google](https://docs.google.com/document/d/18mDviQmpkgwl8IZX0pVNrYCMJiS0_PtLkZ4bX_4DqbM/edit?usp=sharing)
 * [Dataset principal](https://drive.google.com/drive/folders/178J4cy6DblcgNz1ka8KQjRMcnDzC-dt0?usp=sharing)
+* [Analiza date](https://github.com/LauraDiosan-CS/ai-projects-smartglow/blob/main/Complete_Dataset_Analysis.ipynb)
 
 ## 📦 Structura Dataset-ului
 
