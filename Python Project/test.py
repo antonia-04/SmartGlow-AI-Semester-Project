@@ -10,3 +10,5 @@ print("learning how to use git?")
 # & ".\smartglow-env\Scripts\Activate.ps1"  # activate it (Windows PowerShell)
 # pip install fastapi uvicorn tensorflow pillow numpy
 # uvicorn main:app --reload
+print("hello")
+print("learning how to use git?")
