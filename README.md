@@ -1,7 +1,5 @@
 # 🧠 SMARTGLOW
 
-**(Riduri, puncte negre, acnee, etc.)**
-
 [Teaser]: 
 
 ## 👥 Echipă
