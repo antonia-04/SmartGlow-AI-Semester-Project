@@ -18,6 +18,12 @@ Scripts/
 Include/
 share/
 
+Dataset Skincare Products.xlsx
+APLICATIE\acne_model.keras
+APLICATIE\blackheads_model.keras
+APLICATIE\darkspots_model.keras
+APLICATIE\wrinkle_model.keras
+
 # Don't track large model files
 *.h5
 *.hdf5
