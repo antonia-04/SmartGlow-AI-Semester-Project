@@ -1,3 +1,37 @@
+# created by virtualenv automatically
+# Don't track Python environment and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.env
+*.DS_Store
+*.egg-info/
+
+# Don't track virtualenv folders
+venv/
+Lib/
+bin/
+Scripts/
+Include/
+share/
+
+# Don't track large model files
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*pyd
+*.keras
+
+# If using TensorFlow with compiled binaries
+tensorflow/
+
+# Ignore everything by default
+*
+
 smartglow-env/
 smartglow-env copy/
 
@@ -8,8 +42,11 @@ acne_model.h5
 
 * 
 
+# Allow only these:
 !.gitignore
 !README.md
+!Dark-spots-CNN.py
+!Dark-spots-test.py
 !*.py
 !static/
 
