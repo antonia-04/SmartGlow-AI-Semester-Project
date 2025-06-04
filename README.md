@@ -1,6 +1,6 @@
 # 🧠 SMARTGLOW
 
-[Teaser]: 
+[Teaser](https://drive.google.com/file/d/1VvYOvpaY8Ys7fs35l5NFMYl4K8iW4KVO/view?usp=sharing): 
 
 ## 👥 Echipă
 
